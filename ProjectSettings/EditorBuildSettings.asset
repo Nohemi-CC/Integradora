@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 1
+    path: Assets/Scenas/Memoria Secuencial.unity
+    guid: cda7af39cdbb7b5419c0b13cdac4d153
+  - enabled: 1
+    path: "Assets/Scenas/Coordinaci\xF3n Motora.unity"
+    guid: f7af99a0bd3014046b0d6e35e7bb9674
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 8c55c1b532f57fb429a684a8406ba231,
+      type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 2c38b16815cacd3488ff35b7200a6257,
+      type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 882cebd7fdb8cda4fad0405b1a80d341,
+      type: 2}
